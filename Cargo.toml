@@ -1,0 +1,17 @@
+[package]
+name = "accessible-scorebook"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Screen-reader-first baseball and softball scorebook: type standard scoring notation, hear the game back"
+repository = "https://github.com/SignalForHumanity/accessible-scorebook"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = "=0.2.130"
+
+[profile.release]
+opt-level = "s"
+lto = true
